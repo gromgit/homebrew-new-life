@@ -11,11 +11,12 @@ class Unrar < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/gromgit/new-life"
-    sha256 cellar: :any, arm64_golden_gate: "2a76b1e01800a1a46ec50799debfee054f7d061ff32c7aaf7b8d6c6aa9d3206d"
-    sha256 cellar: :any, arm64_tahoe:       "1819d5f95e2a3f9bd2063617340f584cc73301b1cd6068498996f7efd56c6d36"
-    sha256 cellar: :any, arm64_sequoia:     "4b4ee5a01aae47e9b2c3ed2b469580eae074fc926c1703238770a0d6535855bd"
-    sha256 cellar: :any, arm64_linux:       "3661d387a62334fb369bf475bed1288a88be14640172eb73d90e040e392862e3"
-    sha256 cellar: :any, x86_64_linux:      "5886d08457aa84b340a1e5067f1244071e7da8a9583bc52fd09b07a17b5c6e2a"
+    manifest_sha256 "e7bdff5825daf058e2e09365cb36078a9a01a569853637488c932839f4728134"
+    sha256 cellar: :any, arm64_golden_gate: "3174423d5d292b6762e3555d073dbda3ae5048a4bc37a3abf456e3ad3f8d3556"
+    sha256 cellar: :any, arm64_tahoe:       "9addd4b8e7baf787448bf07fbff3eaf29d4607d02f5e90f7a63356465b27bbdf"
+    sha256 cellar: :any, arm64_sequoia:     "24a0ae484477bb9454003109ff718a993aa0af5be909b4996bc36a59b1249522"
+    sha256 cellar: :any, arm64_linux:       "918aca6b0613f244f776708d66fd4ceb57e4e54ff1070793b49164ca432b8a7e"
+    sha256 cellar: :any, x86_64_linux:      "565c9b38b01478d0935fe29d1d640e55ff4ddcc2888f77d2622f14ee7e0cad0a"
   end
 
   def install
